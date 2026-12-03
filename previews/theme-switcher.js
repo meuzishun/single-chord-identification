@@ -8,7 +8,7 @@
   const fromUrl = new URLSearchParams(location.search).get('theme');
   let current = THEMES.includes(fromUrl)
     ? fromUrl
-    : localStorage.getItem('preview-theme') || 'original';
+    : localStorage.getItem('preview-theme') || 'keys';
 
   const themeLink = document.createElement('link');
   themeLink.rel = 'stylesheet';
